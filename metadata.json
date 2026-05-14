@@ -1,0 +1,7 @@
+{
+  "name": "Lumina ERP Mobile",
+  "description": "A high-fidelity mobile companion for Lumina ERP, enabling managers to approve documents and record expenses, and employees to submit cash requests on the go.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

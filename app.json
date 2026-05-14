@@ -1,0 +1,27 @@
+{
+  "name": "LuminaERP",
+  "displayName": "Lumina ERP",
+  "expo": {
+    "name": "Lumina ERP",
+    "slug": "lumina-erp-mobile",
+    "version": "2.4.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lumina.erp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.lumina.erp"
+    }
+  }
+}

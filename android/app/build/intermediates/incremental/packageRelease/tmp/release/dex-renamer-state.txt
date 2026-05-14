@@ -1,0 +1,7 @@
+#Fri Feb 20 07:54:35 CAT 2026
+base.1=/Users/jonathan/Downloads/lumina-erp-mobile/android/app/build/intermediates/dex/release/mergeDexRelease/classes2.dex
+path.1=classes2.dex
+base.0=/Users/jonathan/Downloads/lumina-erp-mobile/android/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

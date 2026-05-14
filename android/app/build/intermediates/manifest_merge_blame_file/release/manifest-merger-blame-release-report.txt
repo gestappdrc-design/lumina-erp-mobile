@@ -1,0 +1,346 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.luminaerptemp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.VIBRATE" />
+12-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:4:5-66
+12-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:4:22-63
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:5:5-81
+13-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:5:22-78
+14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+14-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:6:5-77
+14-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:6:22-74
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->[:react-native-background-timer] /Users/jonathan/Downloads/lumina-erp-mobile/node_modules/react-native-background-timer/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:7:5-68
+15-->[:react-native-background-timer] /Users/jonathan/Downloads/lumina-erp-mobile/node_modules/react-native-background-timer/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:7:22-65
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+16-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:22:5-79
+16-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:22:22-76
+17    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+17-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:25:5-82
+17-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:25:22-79
+18
+19    <permission
+19-->[androidx.core:core:1.9.0] /Users/jonathan/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+20        android:name="com.luminaerptemp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.9.0] /Users/jonathan/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.9.0] /Users/jonathan/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.luminaerptemp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- for android -->
+23-->[androidx.core:core:1.9.0] /Users/jonathan/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.9.0] /Users/jonathan/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+24    <!-- <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/> -->
+25    <!-- <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS"/> -->
+26    <!-- <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" /> -->
+27    <!-- <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" /> -->
+28    <!-- for Samsung -->
+29    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+29-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:19:5-86
+29-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:19:22-83
+30    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" /> <!-- for htc -->
+30-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:20:5-87
+30-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:20:22-84
+31    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+31-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:23:5-81
+31-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:23:22-78
+32    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" /> <!-- for sony -->
+32-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:24:5-83
+32-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:24:22-80
+33    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+33-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:27:5-88
+33-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:27:22-85
+34    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" /> <!-- for apex -->
+34-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:28:5-92
+34-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:28:22-89
+35    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" /> <!-- for solid -->
+35-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:31:5-84
+35-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:31:22-81
+36    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" /> <!-- for huawei -->
+36-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:34:5-83
+36-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:34:22-80
+37    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+37-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:37:5-91
+37-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:37:22-88
+38    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+38-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:38:5-92
+38-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:38:22-89
+39    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" /> <!-- for ZUK -->
+39-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:39:5-93
+39-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:39:22-90
+40    <uses-permission android:name="android.permission.READ_APP_BADGE" /> <!-- for OPPO -->
+40-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:42:5-73
+40-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:42:22-70
+41    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+41-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:45:5-82
+41-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:45:22-79
+42    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" /> <!-- for EvMe -->
+42-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:46:5-83
+42-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:46:22-80
+43    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+43-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:49:5-88
+43-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:49:22-85
+44    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+44-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:5-89
+44-->[me.leolin:ShortcutBadger:1.1.22] /Users/jonathan/.gradle/caches/transforms-3/d12a6bdad71b6851c31ee718e01584f6/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:22-86
+45
+46    <application
+46-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:8:5-44:19
+47        android:name="com.luminaerptemp.MainApplication"
+47-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:9:7-38
+48        android:allowBackup="false"
+48-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:13:7-34
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.9.0] /Users/jonathan/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+50        android:extractNativeLibs="true"
+51        android:icon="@mipmap/ic_launcher"
+51-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:11:7-41
+52        android:label="@string/app_name"
+52-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:10:7-39
+53        android:roundIcon="@mipmap/ic_launcher_round"
+53-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:12:7-52
+54        android:theme="@style/AppTheme" >
+54-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:14:7-38
+55
+56        <!-- Canal de notification pour les approbations -->
+57        <meta-data
+57-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:17:7-117
+58            android:name="com.dieam.reactnativepushnotification.notification_foreground"
+58-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:17:18-94
+59            android:value="true" />
+59-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:17:95-115
+60        <meta-data
+60-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:18:7-116
+61            android:name="com.dieam.reactnativepushnotification.channel_create_default"
+61-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:18:18-93
+62            android:value="true" />
+62-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:18:94-114
+63        <meta-data
+63-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:19:7-123
+64            android:name="com.dieam.reactnativepushnotification.notification_color"
+64-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:19:18-89
+65            android:resource="@color/white" />
+65-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:19:90-121
+66
+67        <receiver android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationActions" />
+67-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:21:7-106
+67-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:21:17-103
+68        <receiver android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher" />
+68-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:22:7-108
+68-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:22:17-105
+69        <receiver
+69-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:23:7-30:18
+70            android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver"
+70-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:23:17-113
+71            android:exported="true" >
+71-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:24:9-32
+72            <intent-filter>
+72-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:25:9-29:25
+73                <action android:name="android.intent.action.BOOT_COMPLETED" />
+73-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:26:11-73
+73-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:26:19-70
+74                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+74-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:27:11-76
+74-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:27:19-73
+75                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+75-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:28:11-75
+75-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:28:19-73
+76            </intent-filter>
+77        </receiver>
+78
+79        <activity
+79-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:32:7-43:18
+80            android:name="com.luminaerptemp.MainActivity"
+80-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:33:9-37
+81            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+81-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:35:9-118
+82            android:exported="true"
+82-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:38:9-32
+83            android:label="@string/app_name"
+83-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:34:9-41
+84            android:launchMode="singleTask"
+84-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:36:9-40
+85            android:windowSoftInputMode="adjustResize" >
+85-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:37:9-51
+86            <intent-filter>
+86-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:39:9-42:25
+87                <action android:name="android.intent.action.MAIN" />
+87-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:40:13-65
+87-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:40:21-62
+88
+89                <category android:name="android.intent.category.LAUNCHER" />
+89-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:41:13-73
+89-->/Users/jonathan/Downloads/lumina-erp-mobile/android/app/src/main/AndroidManifest.xml:41:23-70
+90            </intent-filter>
+91        </activity>
+92
+93        <receiver
+93-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:28:9-35:20
+94            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+94-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:29:13-78
+95            android:exported="true"
+95-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:30:13-36
+96            android:permission="com.google.android.c2dm.permission.SEND" >
+96-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:31:13-73
+97            <intent-filter>
+97-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:32:13-34:29
+98                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+98-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:33:17-81
+98-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:33:25-78
+99            </intent-filter>
+100        </receiver>
+101        <!--
+102             FirebaseMessagingService performs security checks at runtime,
+103             but set to not exported to explicitly avoid allowing another app to call it.
+104        -->
+105        <service
+105-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:41:9-48:19
+106            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+106-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:42:13-82
+107            android:directBootAware="true"
+107-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:43:13-43
+108            android:exported="false" >
+108-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:44:13-37
+109            <intent-filter android:priority="-500" >
+109-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:45:13-47:29
+109-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:45:28-51
+110                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+110-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:46:17-78
+110-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:46:25-75
+111            </intent-filter>
+112        </service>
+113        <service
+113-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:49:9-55:19
+114            android:name="com.google.firebase.components.ComponentDiscoveryService"
+114-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:50:13-84
+115            android:directBootAware="true"
+115-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:35:13-43
+116            android:exported="false" >
+116-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:51:13-37
+117            <meta-data
+117-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:52:13-54:85
+118                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+118-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:53:17-119
+119                android:value="com.google.firebase.components.ComponentRegistrar" />
+119-->[com.google.firebase:firebase-messaging:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/10884bedb9a9a43329ad2c9eb800364c/transformed/jetified-firebase-messaging-21.1.0/AndroidManifest.xml:54:17-82
+120            <meta-data
+120-->[com.google.firebase:firebase-iid:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/0f6772a7e08c0f0be53d1fe6713dbad8/transformed/jetified-firebase-iid-21.1.0/AndroidManifest.xml:32:13-34:85
+121                android:name="com.google.firebase.components:com.google.firebase.iid.Registrar"
+121-->[com.google.firebase:firebase-iid:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/0f6772a7e08c0f0be53d1fe6713dbad8/transformed/jetified-firebase-iid-21.1.0/AndroidManifest.xml:33:17-96
+122                android:value="com.google.firebase.components.ComponentRegistrar" />
+122-->[com.google.firebase:firebase-iid:21.1.0] /Users/jonathan/.gradle/caches/transforms-3/0f6772a7e08c0f0be53d1fe6713dbad8/transformed/jetified-firebase-iid-21.1.0/AndroidManifest.xml:34:17-82
+123            <meta-data
+123-->[com.google.firebase:firebase-datatransport:17.0.10] /Users/jonathan/.gradle/caches/transforms-3/4f23514489e673eae3971359b1ebcd3b/transformed/jetified-firebase-datatransport-17.0.10/AndroidManifest.xml:28:13-30:85
+124                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+124-->[com.google.firebase:firebase-datatransport:17.0.10] /Users/jonathan/.gradle/caches/transforms-3/4f23514489e673eae3971359b1ebcd3b/transformed/jetified-firebase-datatransport-17.0.10/AndroidManifest.xml:29:17-115
+125                android:value="com.google.firebase.components.ComponentRegistrar" />
+125-->[com.google.firebase:firebase-datatransport:17.0.10] /Users/jonathan/.gradle/caches/transforms-3/4f23514489e673eae3971359b1ebcd3b/transformed/jetified-firebase-datatransport-17.0.10/AndroidManifest.xml:30:17-82
+126            <meta-data
+126-->[com.google.firebase:firebase-installations:16.3.5] /Users/jonathan/.gradle/caches/transforms-3/bdb98adf9977427ab4176609c3f08357/transformed/jetified-firebase-installations-16.3.5/AndroidManifest.xml:18:13-20:85
+127                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+127-->[com.google.firebase:firebase-installations:16.3.5] /Users/jonathan/.gradle/caches/transforms-3/bdb98adf9977427ab4176609c3f08357/transformed/jetified-firebase-installations-16.3.5/AndroidManifest.xml:19:17-127
+128                android:value="com.google.firebase.components.ComponentRegistrar" />
+128-->[com.google.firebase:firebase-installations:16.3.5] /Users/jonathan/.gradle/caches/transforms-3/bdb98adf9977427ab4176609c3f08357/transformed/jetified-firebase-installations-16.3.5/AndroidManifest.xml:20:17-82
+129            <!--
+130                This registrar is not defined in the dynamic-module-support sdk itself to allow non-firebase
+131                clients to use it as well, by defining this registrar in their own core/common library.
+132            -->
+133            <meta-data
+133-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:43:13-45:85
+134                android:name="com.google.firebase.components:com.google.firebase.dynamicloading.DynamicLoadingRegistrar"
+134-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:44:17-121
+135                android:value="com.google.firebase.components.ComponentRegistrar" />
+135-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:45:17-82
+136        </service>
+137
+138        <provider
+138-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:26:9-31:39
+139            android:name="com.google.firebase.provider.FirebaseInitProvider"
+139-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:27:13-77
+140            android:authorities="com.luminaerptemp.firebaseinitprovider"
+140-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:28:13-72
+141            android:directBootAware="true"
+141-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:29:13-43
+142            android:exported="false"
+142-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:30:13-37
+143            android:initOrder="100" />
+143-->[com.google.firebase:firebase-common:19.5.0] /Users/jonathan/.gradle/caches/transforms-3/aacd2354929482661cd702e6ad2f8780/transformed/jetified-firebase-common-19.5.0/AndroidManifest.xml:31:13-36
+144
+145        <meta-data
+145-->[com.google.android.gms:play-services-basement:17.0.0] /Users/jonathan/.gradle/caches/transforms-3/f4982a588457462187a3ce8badf7ea0f/transformed/jetified-play-services-basement-17.0.0/AndroidManifest.xml:23:9-25:69
+146            android:name="com.google.android.gms.version"
+146-->[com.google.android.gms:play-services-basement:17.0.0] /Users/jonathan/.gradle/caches/transforms-3/f4982a588457462187a3ce8badf7ea0f/transformed/jetified-play-services-basement-17.0.0/AndroidManifest.xml:24:13-58
+147            android:value="@integer/google_play_services_version" />
+147-->[com.google.android.gms:play-services-basement:17.0.0] /Users/jonathan/.gradle/caches/transforms-3/f4982a588457462187a3ce8badf7ea0f/transformed/jetified-play-services-basement-17.0.0/AndroidManifest.xml:25:13-66
+148
+149        <provider
+149-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+150            android:name="androidx.startup.InitializationProvider"
+150-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+151            android:authorities="com.luminaerptemp.androidx-startup"
+151-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+152            android:exported="false" >
+152-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+153            <meta-data
+153-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+154                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+154-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+155                android:value="androidx.startup" />
+155-->[androidx.emoji2:emoji2:1.2.0] /Users/jonathan/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+156            <meta-data
+156-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/jonathan/.gradle/caches/transforms-3/71b91ea8216105cda74b0317da307340/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+157                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+157-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/jonathan/.gradle/caches/transforms-3/71b91ea8216105cda74b0317da307340/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+158                android:value="androidx.startup" />
+158-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/jonathan/.gradle/caches/transforms-3/71b91ea8216105cda74b0317da307340/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+159        </provider>
+160
+161        <service
+161-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/jonathan/.gradle/caches/transforms-3/3c8ce7608c11d2c124765c7472926828/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+162            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+162-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/jonathan/.gradle/caches/transforms-3/3c8ce7608c11d2c124765c7472926828/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+163            android:exported="false" >
+163-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/jonathan/.gradle/caches/transforms-3/3c8ce7608c11d2c124765c7472926828/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+164            <meta-data
+164-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/jonathan/.gradle/caches/transforms-3/3c8ce7608c11d2c124765c7472926828/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+165                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+165-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/jonathan/.gradle/caches/transforms-3/3c8ce7608c11d2c124765c7472926828/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+166                android:value="cct" />
+166-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/jonathan/.gradle/caches/transforms-3/3c8ce7608c11d2c124765c7472926828/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+167        </service>
+168        <service
+168-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:26:9-30:19
+169            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+169-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:27:13-117
+170            android:exported="false"
+170-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:28:13-37
+171            android:permission="android.permission.BIND_JOB_SERVICE" >
+171-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:29:13-69
+172        </service>
+173
+174        <receiver
+174-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:32:9-34:40
+175            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+175-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:33:13-132
+176            android:exported="false" />
+176-->[com.google.android.datatransport:transport-runtime:2.2.5] /Users/jonathan/.gradle/caches/transforms-3/fdab240e239dec95de5f0db66da57939/transformed/jetified-transport-runtime-2.2.5/AndroidManifest.xml:34:13-37
+177
+178        <meta-data
+178-->[com.facebook.soloader:soloader:0.10.5] /Users/jonathan/.gradle/caches/transforms-3/03d018e18e7118763cc731de8f689ba0/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:12:9-14:37
+179            android:name="com.facebook.soloader.enabled"
+179-->[com.facebook.soloader:soloader:0.10.5] /Users/jonathan/.gradle/caches/transforms-3/03d018e18e7118763cc731de8f689ba0/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:13:13-57
+180            android:value="false" />
+180-->[com.facebook.soloader:soloader:0.10.5] /Users/jonathan/.gradle/caches/transforms-3/03d018e18e7118763cc731de8f689ba0/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:14:13-34
+181    </application>
+182
+183</manifest>
